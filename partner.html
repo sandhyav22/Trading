@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Partner</title>
+<link rel="stylesheet" href="style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>
+    .Login-container {
+      display: flex;
+      width: 100%;
+   
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      background: black;
+    }
+
+    .Login-left {
+      flex: 1;
+      background: url("image/image\ 15\ \(2\).png") no-repeat center center/cover;
+      border-radius: 15px;
+    }
+
+    .Login-right {
+      flex: 1;
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .Login-right h2 {
+      margin-bottom: 15px;
+      text-align: left;
+      color: white;
+    }
+    .Login-right h2 span{
+      color: #BAFD02;
+    }
+     .Login-right h5 {
+      margin-bottom: 15px;
+      text-align: left;
+      color: white;
+      font-size: 20px;
+    }
+     .Login-right p {
+      margin-bottom: 15px;
+      text-align: left;
+      color: white;
+      font-weight: bold;
+    }
+
+
+    .row {
+      display: flex;
+      gap: 10px;
+    }
+
+    .row .form-group {
+      flex: 1;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      position: relative;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    input[type="text"], input[type="password"],input[type="pincode"]{
+      width: 100%;
+      padding: 10px;
+      padding-right: 40px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+      background-color: white;
+    }
+
+    
+
+ 
+    .btn-login {
+      padding: 10px;
+      border: none;
+      border-radius: 15px;
+      background: #BAFD02;
+      color: black;
+      font-size: 15px;
+      cursor: pointer;
+      margin-bottom: 15px;
+      width: 200px;
+      font-weight: bold;
+    }
+    .details h5{
+      font-size: 24px;
+      text-align: center;
+      color: #BAFD02;
+    }
+    .details p{
+      font-size: 24px;
+      text-align: center;
+      color: white;
+    }
+     .section-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: relative;
+      max-width: 1200px;
+      margin: 60px auto;
+      padding: 40px 20px;
+      background: #070C0E;
+     }
+
+     
+    .column {
+      flex: 1 1 300px;
+      padding: 20px;
+      z-index: 1; /* Above the timeline */
+    }
+
+    /* Step layout: icon left, text center, image right */
+    .step {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 60px;
+    }
+
+    .step img.icon {
+      width: 140px;
+      height: 140px;
+      flex-shrink: 0;
+    }
+
+    .step .text-content {
+      flex: 1;
+      padding: 0 20px;
+    }
+
+    .step .text-content h2 {
+      color: #d2f379;
+      margin: 0 0 10px 0;
+       font-size: 24px;
+      font-weight: bold;
+    }
+
+    .step .text-content p {
+      margin: 0;
+      color: white;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .step img.bottom-img {
+      width: 60px;
+      flex-shrink: 0;
+    }
+   </style>
+</head>
+<body>
+
+   <header class="navbar">
+    <div class="logo">
+        <img src="image/logo.png" alt="logo" />
+      
+      </div>
+     
+
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blogs.html" class="active">Blogs</a></li>
+        <li><a href="partner.html">Become a Partner</a></li>
+      </ul>
+    </nav>
+    <div class="icon-btn">
+  <a href="login.html"
+  onmouseover="this.querySelector('i').style.color='greenyellow';" 
+   onmouseout="this.querySelector('i').style.color='white';">
+  <i class="fas fa-user login-icon" title="Login" style="color: white;"></i>
+  </a>
+</div>
+</header>
+    
+  <div class="Login-container">
+    <!-- Left Image -->
+    <div class="Login-left"></div>
+
+    <!-- Right Form -->
+    <div class="Login-right">
+       <h2>Welcome to the First Step<br>of Becoming a <span>TRACO</span> Partner</h2>
+      
+      <form>
+        <!-- First + Last Name -->
+        <div class="row">
+          <div class="form-group">
+            
+            <input type="text" id="name" placeholder="Your Name">
+          </div>
+          <div class="form-group">
+            
+            <input type="Tel" id="Telephone" placeholder="Phone Number">
+          </div>
+        </div>
+        <div class="form-group">
+        
+        <input type="text" id="email" placeholder="E-mail Id">
+        </div>
+      <div class="row">
+        <div class="form-group">
+    
+               
+        <input type="text" id="text" placeholder="Select City                                           🔽">
+        </div>
+        <div class="form-group">
+        
+        <input type="pincode" id="pincode" placeholder="Pincode">
+        </div>
+        </div>
+
+        <!-- Login Button -->
+       <button type="button" class="btn-login">Send OTP</button>
+        <h5>Contact us Alternatively, You can Contact</h5>
+        <h5>Our Business Partner Team</h5>
+        <p>Phone Number : 022 982231</p>
+        <p>Email id: Businesspartner@tranco.in</p>
+</form>
+</div>
+</div>
+<br><br><br>
+<section class="details">
+<h5>People become partners to earn passive income and grow with a trusted brand.</h5>
+<p>They get access to high commissions, marketing<br>support, and long-term business potential.</p>
+</section>
+<br><br><br>
+<hr style="width: 500px; margin-left:32%;">
+
+<br><br><br>
+
+<div class="section-container">
+
+<!-- Left Column -->
+  <div class="column">
+    <div class="step">
+      <img src="image/pic1.png" alt="icon" class="icon">
+      <div class="text-content">
+        <h2>Technology</h2>
+        <p>A customer-centric focus on technology<br>with pioneering product launches like<br>TradeTiger, online browser-based trading,<br>installable terminals, mobile, call n trade<br> and in-person trade through branch offices. </p>
+      </div>
+      
+    </div>
+    <div class="step">
+      <img src="image/pic3.png" alt="icon" class="icon">
+      <div class="text-content">
+        <h2>Research</h2>
+       <p>In an information-centric business like ours,knowledge makes all the difference. We deliver quality and in-depth research.</p>
+      </div>
+      
+    </div>
+    </div>
+
+      <div class="column">
+    <div class="step">
+      <img src="image/pic2.png" alt="icon" class="icon">
+      <div class="text-content">
+        <h2>Training</h2>
+        <p>Comprehensive training for the budiness<br>partner and their employees at the<br>nearest branch.</p>
+      </div>
+     
+    </div>
+    <div class="step">
+      <img src="image/pic4.png" alt="icon" class="icon">
+      <div class="text-content">
+        <h2>Marketing Support</h2>
+        <p>Facilitating business development by<br>client level events, and activities for<br> your outlet.</p>
+      </div>
+      
+    </div>
+    </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1: Logo & Social Icons -->
+    <div class="footer-column">
+        <a href="index.html">
+    <img src="image/logo.png" alt="MyLogo" class="footer-logo">
+  </a>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+       
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-column">
+     
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Information -->
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Resources -->
+    <div class="footer-column">
+      <h3>Resources</h3>
+      <ul>
+        <li><a href="#">FAQ'S</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 5: Newsletter -->
+   <div class="footer-column">
+  <h3>Newsletter</h3>
+ 
+  
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email">
+    <button type="submit">Subscribe</button>
+  </form>
+
+  <p class="newsletter-note">
+    NFT's are Transforming the way<br>
+    Commerce is Transacted.
+  </p>
+</div>
+
+  </div>
+
+</footer>
+</body>
+</html>

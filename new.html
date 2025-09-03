@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Curved Rails</title>
+  <style>
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;   /* ensures bottoms align */
+  max-width: 1000px;
+  border-radius: 20px;
+  overflow: hidden;      
+  
+
+      /* no gap between cards */
+}
+
+.card {
+  flex: 1;                 /* all cards same width */
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Small gray cards */
+.card.small {
+  background: #444;
+  color: #fff;
+  font-size: 1rem;
+  min-height: 250px;       /* shorter */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 8px 8px 20px rgba(223, 221, 221, 0.4);
+}
+
+/* Active middle card (taller) */
+.card.active {
+  background: #9eff00;
+  color: #111;
+  font-weight: bold;
+  min-height: 400px;       /* taller vertically only */
+  padding: 50px 30px;
+    border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+}
+
+
+.card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.card.active h2 {
+  color: #111;
+}
+
+.card.active a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px solid #111;
+  transition: 0.3s;
+}
+
+.card.active a:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cards-container {
+    flex-direction: column;
+  }
+  .card.active {
+    flex: 1; /* reset width on mobile */
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<div class="cards-container">
+  <div class="card small">
+    <h2>01.</h2>
+    <p>Service For Any Level of Expertise.</p>
+  </div>
+
+  <div class="card active">
+    <h2>02.</h2>
+    <h3>Industries Best Practices</h3>
+    <p>
+      We follow the industry's best practices to ensure security,
+      transparency, and performance at every level. From advanced
+      risk management to …….
+    </p>
+    <a href="#">Learn More →</a>
+  </div>
+
+  <div class="card small">
+    <h2>03.</h2>
+    <p>Protected By Insurance</p>
+  </div>
+</div>
+</body>
+</html>

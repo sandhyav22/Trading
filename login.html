@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+  <link rel="stylesheet" href="style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+   <header class="navbar">
+    <div class="logo">
+        <img src="image/logo.png" alt="logo" />
+      
+      </div>
+     
+
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blogs.html" class="active">Blogs</a></li>
+        <li><a href="partner.html">Become a Partner</a></li>
+      </ul>
+    </nav>
+    
+<div class="icon-btn">
+  <a href="login.html"
+  onmouseover="this.querySelector('i').style.color='greenyellow';" 
+  onmouseout="this.querySelector('i').style.color='white';">
+  <i class="fas fa-user login-icon" title="Login" style="color: white;"></i>
+  </a>
+</div>
+</header>    
+    <div class="login-container">
+    <!-- Left Image -->
+    <div class="left"></div>
+
+    <!-- Right Form -->
+    <div class="right">
+      <h2>Login</h2>
+      <br><br>
+
+      <form>
+        <div class="form-group">
+          <label for="email"> Email Id</label>
+          <input type="email" id="email">
+        </div>
+
+        <div class="form-group">
+          <label for="password">Your Password</label>
+          <input type="password" id="password" >
+        </div>
+<br><br>
+       <p>Forget Your Password?</p>
+  <button type="button" class="btn-login" onclick="window.location.href='index.html'">Login</button>
+  <br><br>
+<p><a href="register.html">New Customer? Create Your Account </a></p>
+
+
+      </form>
+    </div>
+    </div>
+
+<br><br>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1: Logo & Social Icons -->
+    <div class="footer-column">
+        <a href="index.html">
+    <img src="image/logo.png" alt="MyLogo" class="footer-logo">
+  </a>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+       
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-column">
+     
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Information -->
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Resources -->
+    <div class="footer-column">
+      <h3>Resources</h3>
+      <ul>
+        <li><a href="#">FAQ'S</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 5: Newsletter -->
+   <div class="footer-column">
+  <h3>Newsletter</h3>
+ 
+  
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email">
+    <button type="submit">Subscribe</button>
+  </form>
+
+  <p class="newsletter-note">
+    NFT's are Transforming the way<br>
+    Commerce is Transacted.
+  </p>
+</div>
+
+  </div>
+
+</footer>
+</body>
+</html>

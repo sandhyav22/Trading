@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index</title>
+      <link rel="stylesheet" href="style.css"/>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <style>  
+  h1 {
+      margin-bottom: 50px;
+    }
+
+    .steps {
+      position: relative;
+      max-width: 1000px;
+      margin: 0 auto;
+      background-color: transparent;
+    }
+
+    .steps-container {
+      display: flex;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+      background-color: transparent;
+    }
+
+    .step {
+      width: 22%;
+      text-align: center;
+      position: relative;
+      background-color: transparent;
+    }
+
+    .circle {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      background: #111;
+      margin: 0 auto 20px auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      box-shadow: 0 0 25px 10px rgba(138, 255, 0, 0.7);
+      border: 2px solid #8eff00;
+      color: #00bfff;
+      font-size: 30px;
+      position: relative;
+      z-index: 2;
+    }
+.step.top {
+  flex-direction: column; /* text ABOVE circle */
+}
+
+.step.bottom {
+  flex-direction: column-reverse; /* text BELOW circle */
+}
+    /* Alternate circle positions */
+    .step:nth-child(odd) .circle {
+      margin-top: -40px; /* odd = up */
+    }
+    .step:nth-child(even) .circle {
+      margin-top: 80px; /* even = down */
+    }
+
+    .step h3 {
+      margin: 10px 0;
+      font-size: 1.2rem;
+      background-color: transparent;
+      color: white;
+    }
+    .step p {
+      font-size: 0.9rem;
+      color: #BAFD02;
+      background-color: transparent;
+    }
+
+    /* SVG Connector Lines */
+    svg.connector {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 400px;
+      z-index: 1;
+      overflow: visible;
+    }
+
+    svg path {
+      fill: none;
+      stroke-width: 4;
+      filter: drop-shadow(0 0 6px #8eff00);
+    }
+
+    svg path.first {
+      stroke: #BAFD02;
+    }
+    svg path.second {
+      stroke: #BAFD02;
+    }
+
+
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;   /* ensures bottoms align */
+  max-width: 1000px;
+  border-radius: 20px;
+  overflow: hidden;   
+  background-color: transparent;  
+  margin-left: 15%;
+  
+
+      /* no gap between cards */
+}
+
+.card {
+  flex: 1;                 /* all cards same width */
+  padding: 30px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+ 
+    background-color: transparent; 
+}
+
+/* Small gray cards */
+.card.small {
+  background: #444;
+  color: #fff;
+  font-size: 1rem;
+  min-height: 250px;       /* shorter */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-shadow: 8px 8px 20px rgba(223, 221, 221, 0.4);
+  
+}
+
+/* Active middle card (taller) */
+.card.active {
+  background: #9eff00;
+  color: #111;
+  font-weight: bold;
+  min-height: 400px;       /* taller vertically only */
+  padding: 50px 30px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+
+  display: flex;           /* enable flex */
+  flex-direction: column;  /* stack children vertically */
+  justify-content: center; /* center vertically */
+  align-items: center;     /* center horizontally */
+  text-align: center;      /* ensure text inside <p>, <h2>, etc. is centered */
+}
+
+.card.active h2,
+.card.active h3,
+.card.active p {
+  color: #111;
+  background-color: transparent; 
+}
+
+.card h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  background-color: transparent; 
+}
+
+.card.active h2 {
+  color: #111;
+  background-color: transparent; 
+  text-align: center;
+}
+.card.active h3 {
+  color: #111;
+  background-color: transparent; 
+  text-align: center;
+}
+.card.active p {
+  color: #111;
+  background-color: transparent; 
+  text-align: center;
+}
+.card p {
+  color: white;
+  background-color: transparent; 
+}
+.card.active a {
+  display: inline-block;
+  margin-top: 15px;
+  color: #111;
+  text-decoration: none;
+  font-weight: bold;
+  border-bottom: 1px solid #111;
+  transition: 0.3s;
+  background-color: transparent; 
+}
+
+
+
+/* Responsive */
+@media (max-width: 900px) {
+  .cards-container {
+    flex-direction: column;
+  }
+  .card.active {
+    flex: 1; /* reset width on mobile */
+  }
+}
+
+  </style>
+</head>
+<body>
+ <header class="navbar">
+    <div class="logo">
+        <img src="image/logo.png" alt="logo" />
+      
+      </div>
+     
+
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="blogs.html" class="active">Blogs</a></li>
+        <li><a href="partner.html">Become a Partner</a></li>
+      </ul>
+    </nav>
+    
+<div class="icon-btn">
+  <a href="login.html"
+  onmouseover="this.querySelector('i').style.color='greenyellow';" 
+   onmouseout="this.querySelector('i').style.color='white';">
+  <i class="fas fa-user login-icon" title="Login" style="color: white;"></i>
+  </a>
+</div>
+</header>
+
+
+<div class="Banner">
+  <div class="banner-content">
+    <h4>Keep Your Money Safe<span>!!!!</span></h4>
+    <h3>
+      Build Confidence With<br>Every Single Trade.<br>
+      <span>Invest for Your Future</span>
+    </h3>
+    <hr>
+     <div class="user-strip">
+      <div class="user-images">
+        <img src="image/download.jfif" alt="User 1">
+        <img src="image/edited-shutterstock_493429210-2200x1440.jpeg" alt="User 2">
+        <img src="image/istockphoto-1365223878-612x612.jpg" alt="User 3">
+        <img src="image/image 8 (1).png" alt="User 4">
+        <img src="image/image 6.png" alt="User 5">
+      </div>
+      <div class="user-text">
+        <strong>500+</strong>
+        <p>Realtime Users</p>
+      </div>
+    </div>
+
+    <!-- Journey CTA -->
+    <div class="journey-cta">
+  <div class="double-circle">
+    <div class="circle-outline"></div>
+    <div class="circle-filled">
+      <span>➜</span>
+    </div>
+  </div>
+      <p>Your Trading Journey Started Here....</p>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+<section class="experience">
+ 
+  <div class="content">
+    <!-- HR and Number with spotlight -->
+    <div class="number-row">
+      <hr class="exp-line">
+      <div class="big-number">
+        <div class="spotlight"></div>
+        <img src="image/image_6__1_-removebg-preview.png" alt="20 Years">
+      </div>
+    </div>
+
+    <!-- Description -->
+    <p>
+      20 years of industry expertise, we've empowered thousands of traders 
+      to take control of their financial future. Our platform 
+      <span>combines proven experience with cutting-edge tools to help 
+      you trade smarter, faster, and more confidently.</span>
+    </p>
+     <h2>Your<span>Trusted</span> <br>Patners of TRACO</h2>
+<p>Built on trust. Driven by results.<br>Your partner in evry market move.</p>
+  </div>
+
+  <!-- Right side image -->
+  <div class="phone-img">
+    <img src="image/image_4-removebg-preview.png" alt="Trading Chart Phone">
+  </div>
+  <br><br>
+ 
+</section>
+
+  <div class="cards-container">
+  <div class="card small">
+    <h2>01.</h2>
+    <p>Service For Any Level of Expertise.</p>
+  </div>
+
+  <div class="card active">
+    <h2>02.</h2>
+    <h3>Industries Best Practices</h3>
+    <p>
+      We follow the industry's best practices to ensure security,
+      transparency, and performance at every level. From advanced
+      risk management to …….
+    </p>
+    <a href="#">Learn More →</a>
+  </div>
+
+  <div class="card small">
+    <h2>03.</h2>
+    <p>Protected By Insurance</p>
+  </div>
+</div>
+<br><br><br><br>
+<section class="STEPS">
+<h1>How it Works?</h1>
+  <div class="steps">
+    <!-- Connector Lines -->
+    <svg class="connector">
+      <path class="first" d="" />
+      <path class="second" d="" />
+    </svg>
+    <!-- Steps -->
+    <div class="steps-container">
+      <div class="step">
+        <div class="circle">📝</div>
+        <h3>Apply</h3>
+        <p>Join thousands of traders who trust our platform every day.</p>
+      </div>
+
+       <div class="step top">
+        
+        <h3>Assessment</h3>
+        <p>Take our short assessment to discover your trading style and tools that fit you best.</p>
+        <div class="circle">📋</div>
+      </div>
+
+      <div class="step">
+        <div class="circle">💰</div>
+        <h3>Get Funded</h3>
+        <p>Trade with our capital and keep up to 90% of profits.</p>
+      </div>
+
+        <div class="step top">
+        
+        <h3>Trade & Grow</h3>
+        <p>Whether you're just starting or scaling up, our tools, support, and funding help you grow with confidence.</p>
+      <div class="circle">📈</div>
+      </div>
+    </div>
+  </div>
+
+</section> <br><br><br>
+<img src="image/sc.png" alt="dashboard"/>
+<br><br><br><br><br><br><br><br><br>
+<section class="grid">
+  <h2>Build a <span>Strong</span> Community</h2>
+
+  <p>
+    Join a global ntwork of passionate traders. Share strategies<br>
+    learn from experts, and grow together in a supportive,<br>
+    success driven environment.
+  </p>
+  <br><br>
+  <div class="grid-container">
+    <!-- Row 1 (3 images) -->
+    <div class="grid-item"><img src="image/Pros-of-Trading-Partner-1024x616.png" alt=""></div>
+    <div class="grid-item"><img src="image/image 10 (1).png" alt=""></div>
+    <div class="grid-item"><img src="image/SG photo.jfif" alt=""></div>
+</div>
+<br>
+    <!-- Row 2 (2 images) -->
+      <div class="Grid-container">
+    <div class="grid-item row-2"><img src="image/image 10.png" alt=""></div>
+    <div class="grid-item row-2"><img src="image/Canadas-Top-Trading-Partners.jpg" alt=""></div>
+  </div>
+</section>
+
+<br><br><br>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Column 1: Logo & Social Icons -->
+    <div class="footer-column">
+        <a href="index.html">
+    <img src="image/logo.png" alt="MyLogo" class="footer-logo">
+  </a>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+       
+      </div>
+    </div>
+
+    <!-- Column 2: Quick Links -->
+    <div class="footer-column">
+     
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Trade Investor</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Become a Partner</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 3: Information -->
+    <div class="footer-column">
+      <h3>Information</h3>
+      <ul>
+        <li><a href="#">Market Explore</a></li>
+        <li><a href="#">Ready Token</a></li>
+        <li><a href="#">Main Option</a></li>
+        <li><a href="#">File Checking</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 4: Resources -->
+    <div class="footer-column">
+      <h3>Resources</h3>
+      <ul>
+        <li><a href="#">FAQ'S</a></li>
+        <li><a href="#">Blogs</a></li>
+        <li><a href="#">Doc</a></li>
+        <li><a href="#">Press Kit</a></li>
+      </ul>
+    </div>
+
+    <!-- Column 5: Newsletter -->
+   <div class="footer-column">
+  <h3>Newsletter</h3>
+ 
+  
+  <form class="newsletter-form">
+    <input type="email" placeholder="Enter your email">
+    <button type="submit">Subscribe</button>
+  </form>
+
+  <p class="newsletter-note">
+    NFT's are Transforming the way<br>
+    Commerce is Transacted.
+  </p>
+</div>
+
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
